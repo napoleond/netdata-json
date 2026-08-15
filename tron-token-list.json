@@ -1,0 +1,25 @@
+{
+  "name": "Tether USD Token List",
+  "logoURI": "https://i.ibb.co/s9HhX5jP/file-00000000b53482468cb1a919f5cc14ff.png",
+  "keywords": ["tron", "usdt", "trc20"],
+  "timestamp": "2026-08-15T00:00:00.000Z",
+  "tokens": [
+    {
+      "chainId": 728126428,
+      "address": "TPHjxcwuDiAJtnySMo99ou7Rbqo8cqVhsh",
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "logoURI": "https://i.ibb.co/s9HhX5jP/file-00000000b53482468cb1a919f5cc14ff.png",
+      "extensions": {
+        "website": "https://tron.network/",
+        "description": "A utility token for blockchain education and Web3 development on TRON."
+      }
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
